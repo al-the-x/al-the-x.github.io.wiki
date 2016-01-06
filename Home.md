@@ -1,3 +1,15 @@
+# Logo & Colors
+
+[![David Rogers aka AL the X](https://secure.gravatar.com/avatar/29c8aeb1641fdd7ac14fd94d4f874e26)](https://secure.gravatar.com/avatar/29c8aeb1641fdd7ac14fd94d4f874e26)
+
+## Color Palette: http://j.mp/1JurIyR
+
+* Dark Blue: `#333366`
+* Light Blue: `#5555AA`
+* Yellow: `#EECC00`
+* Tan: `#BB8855`
+* Brown: `#664433`
+
 # Information Architecture
 
 ## al-the-x.me -- Landing Page
