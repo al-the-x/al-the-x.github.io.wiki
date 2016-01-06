@@ -9,7 +9,7 @@
 
 # Information Architecture
 
-## al-the-x.me -- Landing Page
+## [al-the-x.me -- Landing Page](../milestones/Landing Page 1.0)
 
 * Title: _David Rogers aka **AL the X**_
 * Copy: http://about.me/al_the_x
@@ -29,14 +29,12 @@
 * Footer Navigation
 * Slide-out Navigation
 
-## book.al-the-x.me -- Online Booking
-
-## thoughts.al-the-x.me -- Blog @ Tumblr
-
-* Tumblr Theme-ing. Yay.
+## [thoughts.al-the-x.me -- Tumblr Theme](../milestones/Tumblr Theme 1.0)
 
 ### Home / Landing
 
 ### Listing Posts
 
 ### Individual Post
+
+## [book.al-the-x.me -- Booking Page](../milestones/Booking Page 1.0)
