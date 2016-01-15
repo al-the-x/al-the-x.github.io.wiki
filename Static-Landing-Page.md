@@ -1,4 +1,4 @@
-# Static Landing Page ([issues](../milestones/Static Landing Page 1.0))
+> [Issues](../milestones/Static Landing Page 1.0)
 
 * Section:
   * Image: Avatar
