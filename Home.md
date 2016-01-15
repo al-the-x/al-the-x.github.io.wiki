@@ -10,5 +10,5 @@
 # Information Architecture
 
 * [al-the-x.me -- Static Landing Page 1.0](Static-Landing-Page)
-* [thoughts.al-the-x.me -- Tumblr Theme 1.0](Tumblr–Theme)
+* [thoughts.al-the-x.me -- Tumblr Theme 1.0](Tumblr-Theme)
 * [book.al-the-x.me -- Booking Page](Booking-Page)
