@@ -15,5 +15,5 @@
 * CTAs:
   * Get my help via `book.al-the-x.me`
   * Get in touch via Social Links
-* [Footer Navigation](footer-nav)
-* [Slide-out Navigation](slide-out-nav)
+* [Footer Navigation](Footer-Nav)
+* [Slide-out Navigation](Slide---out-Nav)
