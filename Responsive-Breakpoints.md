@@ -1,6 +1,4 @@
-## Responsive Breakpoints
-
-### Target Devices
+## Target Devices
 
 * Mobile: (3.5" to 4") x (4" to 6")
   * Portrait: `screen and (max-width: 3in)`
