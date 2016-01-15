@@ -20,6 +20,6 @@
   * partitions: 1/2, 3/4, full
   * resolutions: ??
 * TVs:
-  * screen sizes: 34", 42", 50"
+  * screen sizes: 34", 42", 50", 72"
   * partitions: 3/4, full
   * resolutions: 1080x720, 1920x1080
