@@ -7,6 +7,8 @@
   * GitHub
   * LinkedIn
   * Stack Overflow
+
 ----
+
 * [Get Help!](Booking-Page)
 * [Thoughts](Tumblr-Theme)
