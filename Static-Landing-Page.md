@@ -1,4 +1,4 @@
-# Static Landing Page [:ballot_box_with_check: issues](../milestones/Static Landing Page 1.0)
+# Static Landing Page ([issues](../milestones/Static Landing Page 1.0))
 
 * Title: _David Rogers aka **AL the X**_
 * Copy: http://about.me/al_the_x
