@@ -1,6 +1,6 @@
 # Static Landing Page ([issues](../milestones/Static Landing Page 1.0))
 
-* Title: _David Rogers aka **AL the X**_
+* Title: _David Rogers aka **"AL the X"**_
 * Copy: http://about.me/al_the_x
 * Social Links
   * Twitter: http://twitter.com/al_the_x
