@@ -1,16 +1,14 @@
 # Static Landing Page ([issues](../milestones/Static Landing Page 1.0))
 
-* Title: _David Rogers aka **"AL the X"**_
-* Copy: http://about.me/al_the_x
-* Social Links
-  * Twitter: http://twitter.com/al_the_x
-  * LinkedIn: http://linkedin.com/in/althex
-  * GitHub: http://github.com/al-the-x
-  * Stack Overflow: http://stackoverflow.com/users/126992/al-the-x
+* Section:
+  * Image: Avatar
+  * Title: _David Rogers aka **"AL the X"**_
+* Section: Copy from [About ME page](http://about.me/al_the_x)
+* Section: [Social Links](Social-Links)
 * Tabbed Panels:
-  * Thoughts -- Recent blog-posts / tweets
+  * Thoughts -- Recent blog-posts / tweets (external link, too)
     * Import via Tumblr RSS feed / Twitter embed API?
-  * Projects -- http://linkedin.com/in/althex#projects
+  * [Projects](http://linkedin.com/in/althex#background-projects)
     * Import via LinkedIn API (public) or build process
 * CTAs:
   * Get my help via `book.al-the-x.me`
