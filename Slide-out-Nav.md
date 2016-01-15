@@ -1,11 +1,8 @@
-* Contact
-  * mailto:hello@al-the-x.me
-  * tel:843-345-3522
-  * [Twitter](http://j.mp/al_the_x--twitter) 
-    * [Follow Button](Twitter-Follow-Button)?
+* Contact Me
+  * [hello@al-the-x.me](mailto:hello@al-the-x.me)
+  * [843-345-3522](tel:843-345-3522)
   * [Ask Me Anything (GitHub)](https://github.com/al-the-x/ama)
-  * [LinkedIn](http://j.mp/al_the_x--linkedin)
-  * [Stack Overflow](http://j.mp/al_the_x--stackoverflow)
+* Connect on: [Social Links](Social-Links)
 * LINE
 * [Get Help!](Booking-Page)
 * [Thoughts](Tumblr-Theme)
