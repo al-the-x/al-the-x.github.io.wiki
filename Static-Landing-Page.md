@@ -3,6 +3,7 @@
 * Section:
   * Image: Avatar
   * Title: _David Rogers aka **"AL the X"**_
+  * Subtitle: **I build robots that run your business for you.**
 * Section: Hook
   * Heading: **Wouldn't you like a robot to help run _your_ business?**
   * _Brief_ expository paragraph
