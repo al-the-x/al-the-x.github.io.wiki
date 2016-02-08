@@ -3,15 +3,14 @@
 * Section:
   * Image: Avatar
   * Title: _David Rogers aka **"AL the X"**_
-* Section: Copy from [About ME page](http://about.me/al_the_x)
-* Section: [Social Links](Social-Links)
-* Tabbed Panels:
-  * Thoughts -- Recent blog-posts / tweets (external link, too)
-    * Import via Tumblr RSS feed / Twitter embed API?
-  * [Projects](http://linkedin.com/in/althex#background-projects)
-    * Import via LinkedIn API (public) or build process
-* CTAs:
-  * Get my help via `book.al-the-x.me`
-  * Get in touch via Social Links
+* Section: Hook
+  * Heading: **Wouldn't you like a robot to help run _your_ business?**
+  * _Brief_ expository paragraph
+  * Value Proposition x3 -- You need X / want to do Y
+* CTA: _Book a FREE consultation today!_
+  * Initially via Calendly / eventually via `book` app
+  * Add submissions to Autoresponder in Benchmark?
+* Section: "Features" -- icon and brief copy explaining productized services
+  * Code Review (link to more details)
 * [Footer Navigation](Footer-Nav)
 * [Slideout Navigation](Slideout-Nav)
